@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>BOURBON FA — Légal</title>
+<link rel="icon" href="favicon.ico" />
+<style>
+/* same global styles as index (kept concise for brevity) */
+:root{--gold:#ffb84d;--gold2:#ff8a00}
+body{margin:0;font-family:Poppins,Arial;background:linear-gradient(-45deg,#0f0f0f,#1a1a1a);color:#fff}
+header img{width:100%;height:200px;object-fit:cover}
+nav{display:flex;gap:8px;justify-content:center;padding:12px;background:rgba(0,0,0,.25)}
+.nav-btn{padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.03);color:#fff;text-decoration:none;font-weight:700}
+.nav-btn.active{background:linear-gradient(90deg,var(--gold),var(--gold2));color:#111}
+main{max-width:1200px;margin:18px auto;padding:18px}
+.cat-title{color:var(--gold);font-size:20px;margin:18px 0 8px}
+.grid{display:grid;gap:12px}
+.cols-4{grid-template-columns:repeat(4,1fr)}
+.card{background:rgba(255,255,255,.03);padding:12px;border-radius:10px;text-align:center}
+.logo{width:84px;height:84px;border-radius:50%;background:#111;display:block;margin:0 auto 8px;object-fit:contain;border:2px solid rgba(255,184,77,.4)}
+@media(max-width:1000px){.cols-4{grid-template-columns:repeat(3,1fr)}}@media(max-width:720px){.cols-4{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.cols-4{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <img src="asset/image/banniere.gif" alt="">
+  <nav>
+    <a class="nav-btn" href="index.html">Accueil</a>
+    <a class="nav-btn active" href="legal.html">Légal</a>
+    <a class="nav-btn" href="illegal.html">Illégal</a>
+    <a class="nav-btn" href="reglement.html">Règlement</a>
+    <a class="nav-btn" href="equipe.html">Équipe</a>
+    <a class="nav-btn" href="admin.html">Admin</a>
+  </nav>
+</header>
+
+<main>
+  <h1 style="margin:6px 0;color:var(--gold)">Entreprises légales</h1>
+  <p style="color:#cfcfcf">Découvrez les entreprises jouables sur BOURBON FA. Chaque structure contribue à la vie économique du serveur RP.</p>
+
+  <!-- Category: Restauration -->
+  <h2 class="cat-title">🍔 Restauration & Alimentation</h2>
+  <div class="grid cols-4">
+    <div class="card"><img class="logo" src="asset/image/bs.png" alt=""><div style="font-weight:800">Burger Shot</div><div style="color:#cfcfcf;font-size:13px">Restauration rapide emblématique.</div></div>
+    <div class="card"><img class="logo" src="asset/image/mcdoodies.png" alt=""><div style="font-weight:800">Mc Doodies</div><div style="color:#cfcfcf;font-size:13px">Fast-food international.</div></div>
+    <div class="card"><img class="logo" src="asset/image/clucknbites.png" alt=""><div style="font-weight:800">Cluck'n Bites</div><div style="color:#cfcfcf;font-size:13px">Poulet croustillant & street food.</div></div>
+    <div class="card"><img class="logo" src="asset/image/pizzacrust.png" alt=""><div style="font-weight:800">Pizza Crust</div><div style="color:#cfcfcf;font-size:13px">Livraison & service rapide.</div></div>
+    <div class="card"><img class="logo" src="asset/image/chickenpop.png" alt=""><div style="font-weight:800">Pop Chicken</div><div style="color:#cfcfcf;font-size:13px">Street food populaire.</div></div>
+  </div>
+
+  <!-- continue next rows -->
+  <div style="height:12px"></div>
+
+  <h2 class="cat-title">🏛️ Gouvernement & Services Publics</h2>
+  <div class="grid cols-4">
+    <div class="card"><img class="logo" src="asset/image/lsmc.png" alt=""><div style="font-weight:800">LSMC</div><div style="color:#cfcfcf;font-size:13px">Service médical — EMS.</div></div>
+    <div class="card"><img class="logo" src="asset/image/lspd.png" alt=""><div style="font-weight:800">LSPD</div><div style="color:#cfcfcf;font-size:13px">Police & sécurité publique.</div></div>
+    <div class="card"><img class="logo" src="asset/image/taxi.png" alt=""><div style="font-weight:800">Taxi Service</div><div style="color:#cfcfcf;font-size:13px">Transport urbain RP.</div></div>
+    
+  </div>
+
+  <div style="height:12px"></div>
+
+  <h2 class="cat-title">🔧 Industrie & Automobile</h2>
+  <div class="grid cols-4">
+    <div class="card"><img class="logo" src="asset\image\lsc.png" alt=""><div style="font-weight:800">LS Custom</div><div style="color:#cfcfcf;font-size:13px">Garage & tuning RP.</div></div>
+    <div class="card"><img class="logo" src="asset\image\d8.png" alt=""><div style="font-weight:800">Dynasty 8</div><div style="color:#cfcfcf;font-size:13px">Immobilier & locations.</div></div>
+  </div>
+
+  <div style="height:12px"></div>
+
+  <h2 class="cat-title">🌿 Détente & Bien-être</h2>
+  <div class="grid cols-4">
+    <div class="card"><img class="logo" src="asset\image\malibu.png" alt=""><div style="font-weight:800">Malibu</div><div style="color:#cfcfcf;font-size:13px">Bar lounge de la côte.</div></div>
+    <div class="card"><img class="logo" src="asset\image\leafnlatte.png" alt=""><div style="font-weight:800">Leaf & Latte</div><div style="color:#cfcfcf;font-size:13px">Café urbain & ambiance chill.</div></div>
+    <div class="card"><img class="logo" src="asset\image\khusbites.png" alt=""><div style="font-weight:800">Kush Bites</div><div style="color:#cfcfcf;font-size:13px">Boutique CBD légale.</div></div>
+    <div class="card"><img class="logo" src="asset\image\kushland.png" alt=""><div style="font-weight:800">Kushland</div><div style="color:#cfcfcf;font-size:13px">Culture légale encadrée.</div></div>
+    <div class="card"><img class="logo" src="asset\image\hooka.png" alt=""><div style="font-weight:800">hooka lounge</div><div style="color:#cfcfcf;font-size:13px">Bar detente bar a chicha boite de nuit.</div></div>
+  </div>
+
+  <div style="height:18px"></div>
+  <img src="asset\image\legal.png" alt="Illustration Légal" style="width:100%;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.6);border:2px solid rgba(255,184,77,.25)">
+</main>
+
+<footer style="text-align:center;color:#888;padding:28px 0">© <span id="year">2025</span> BOURBON FA</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

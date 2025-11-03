@@ -1,0 +1,25 @@
+BOURBON_FA/
+├─ index.html
+├─ legal.html
+├─ illegal.html
+├─ reglement.html
+├─ equipe.html
+├─ admin.html
+├─ favicon.ico
+└─ assets/
+   ├─ banners/
+   │   └─ bourbon_banner.gif        ← Bannière animée 200px, boucle infinie
+   ├─ sections/
+   │   ├─ legal.jpg                 ← Placeholder doré/noir
+   │   └─ illegal.jpg               ← Placeholder sombre
+   ├─ logos/                        ← Logos ronds dorés vides
+   │   ├─ burgershot.png
+   │   ├─ lspd.png
+   │   ├─ lsmc.png
+   │   ├─ etc.
+   └─ misc/
+       ├─ placeholder1.jpg
+       ├─ placeholder2.jpg
+       ├─ placeholder_team1.jpg
+       ├─ placeholder_team2.jpg
+       └─ border_gold.png
